@@ -24,6 +24,10 @@
      <remote name="sfX" fetch="https://github.com/sfX-Android/" />
      <project path="vendor/extendrom" name="android_vendor_extendrom" remote="sfX" revision="main" />
 
+    <!-- gapps-->
+     <remote name="gapps" fetch="https://github.com/MindTheGapps/" />
+     <project path="vendor/gapps" name="vendor_gapps" remote="gapps" revision="cinnamonbun" />
+
   <!-- AOSP Projects -->
   <project path="build/make" name="LineageOS/android_build" groups="pdk,sysui-studio" >
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
